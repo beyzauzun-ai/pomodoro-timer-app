@@ -26,6 +26,35 @@ This project helps users stay focused and productive using the Pomodoro techniqu
 * ⚡ Fast and lightweight (no frameworks)
 
 ---
+## 🧪 Test Plan
+
+The application was manually tested to ensure correct functionality.
+
+### ✅ Test Cases
+
+1. Timer starts correctly (25:00 → countdown)  
+2. Timer switches between modes (Pomodoro / Short Break / Long Break)  
+3. UI updates when switching modes  
+4. Timer resets properly  
+5. Timer does not go below 00:00  
+6. Page loads correctly on browser  
+7. Responsive layout works on different screen sizes  
+
+---
+
+## 📊 Test Results
+
+- ✔ Timer countdown works correctly  
+- ✔ Mode switching updates UI  
+- ✔ Reset functionality works  
+- ✔ No crashes or UI issues observed  
+- ✔ Fully functional in browser  
+
+---
+
+## 💡 Conclusion
+
+The Pomodoro Timer is fully functional and ready for use.
 
 ## 🛠️ Tech Stack
 
